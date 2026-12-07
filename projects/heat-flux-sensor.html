@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radiative heat flux sensor | Oakridge Instruments Ltd.</title>
+  <meta name="description" content="A Schmidt-Boelter type heat flux sensor built from readily available parts, matching commercial gauges at a fraction of the cost.">
+  <meta name="theme-color" content="#0b100e">
+  <link rel="icon" href="../assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/logo-leaf.png" alt="Oakridge Instruments logo"><span>Oakridge Instruments</span></a>
+    <nav class="nav"><a href="../#work">Projects</a><a href="../#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page-head">
+    <p class="section-label">Sample project, not under NDA</p>
+    <h1>Radiative heat flux sensor</h1>
+    <p class="lead-sub">A Schmidt-Boelter type sensor for measuring thermal radiation, designed to match the performance of commercial gauges while using inexpensive, readily available parts.</p>
+    <div class="tags"><span class="tag">Thermal sensing</span><span class="tag">Calibration</span><span class="tag">Prototyping</span></div>
+  </div>
+  <figure class="hero-figure">
+    <img src="../assets/img/projects/heatflux-system.jpg" alt="Radiative heat flux sensor on a positioning stage facing a flame on an optical table">
+  </figure>
+  <div class="prose">
+    <h2>The goal</h2>
+    <p>Commercial Schmidt-Boelter gauges are accurate but expensive and often have long lead times. The goal was a sensor with the same sensitivity, resolution and measurement uncertainty, built at a fraction of the cost from readily available parts.</p>
+    <h2>How it works</h2>
+    <p>Incoming radiation is absorbed on a coated surface and conducted through a thermoelectric (Peltier) element, which produces a voltage proportional to the heat flux. The absorbing surface is coated with carbon nanoparticles for an emissivity of 0.986 across the visible and near-infrared. We carried out the thermal, mechanical and electrical design in-house.</p>
+    <div class="gallery gallery-1"><figure class="narrow"><img src="../assets/img/projects/heatflux-diagram.jpg" alt="Cross-section of the heat flux sensor: convection shield, radiation guard, high emissivity coating, thermoelectric element, thermal joint, liquid-cooled heat exchanger and thermal sensors wired to a DAQ" loading="lazy"><figcaption>Sensor layout: shielded, coated thermoelectric element on a liquid-cooled heat exchanger, with thermal sensors logged by a DAQ.</figcaption></figure></div>
+    <h2>Testing and calibration</h2>
+    <p>Two prototypes were built. The second uses a 3 mm by 3 mm element for a wider field of view. Output was checked for linearity against received heat, and the sensor was calibrated with an LED of known total optical output, accurate to within 0.5%.</p>
+    <h2>Outcome</h2>
+    <p>The sensors are in service in laboratory and industrial settings and have proven highly reliable. The main trade-off is a response time of about 20 s, which a lower thermal mass element would shorten.</p>
+    <h2>Key specifications</h2>
+    <table class="specs">
+      <tr><td>Sensing element</td><td>Thermoelectric (Peltier), 3 x 3 mm in the second prototype</td></tr>
+      <tr><td>Absorber coating</td><td>Carbon nanoparticles, emissivity 0.986 (visible to near-IR)</td></tr>
+      <tr><td>Calibration reference</td><td>LED source, known total output within 0.5%</td></tr>
+      <tr><td>Response time</td><td>About 20 s</td></tr>
+    </table>
+  </div>
+  <a class="back" href="../#work">&larr; Back to all projects</a>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><span class="foot-brand"><img src="../assets/img/logo-leaf.png" alt=""> &copy; Oakridge Instruments Ltd.</span><span>Vancouver, BC</span></div>
+</footer>
+</body>
+</html>

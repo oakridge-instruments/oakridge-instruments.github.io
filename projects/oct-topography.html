@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OCT surface topography | Oakridge Instruments Ltd.</title>
+  <meta name="description" content="3D surface topography and contact-point mapping of fabrics from optical coherence tomography, with custom image processing.">
+  <meta name="theme-color" content="#0b100e">
+  <link rel="icon" href="../assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/logo-leaf.png" alt="Oakridge Instruments logo"><span>Oakridge Instruments</span></a>
+    <nav class="nav"><a href="../#work">Projects</a><a href="../#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page-head">
+    <p class="section-label">Sample project, not under NDA</p>
+    <h1>OCT surface topography</h1>
+    <p class="lead-sub">Measuring the 3D surface of woven fabrics, and where they touch a flat surface, using optical coherence tomography and custom image processing.</p>
+    <div class="tags"><span class="tag">Optics</span><span class="tag">3D imaging</span><span class="tag">Image processing</span></div>
+  </div>
+  <figure class="hero-figure">
+    <img src="../assets/img/projects/oct-system.jpg" alt="Benchtop OCT imaging system scanning a fabric sample on an optical table">
+  </figure>
+
+  <div class="prose">
+    <h2>The problem</h2>
+    <p>How a fabric touches a surface controls heat and mass transfer in processes such as drying. Microscope images show the weave, but not its 3D shape or where it actually makes contact.</p>
+    <h2>How it works</h2>
+    <p>Optical coherence tomography (OCT) gives a 3D volume of the sample. We wrote image-processing code that finds the surface in that volume by checking clusters of neighbouring voxels, then builds the 3D topography and maps the contact points between the fabric and a flat surface.</p>
+    <h2>Results</h2>
+    <p>For each fabric we produced orthogonal OCT views, a 3D surface map and a contact-point map, and compared them side by side with reflected-light microscope images.</p>
+    <div class="gallery gallery-1"><figure class="narrow"><img src="../assets/img/projects/oct-views.jpg" alt="Surface photos, OCT orthogonal views and contact maps for four fabrics" loading="lazy"><figcaption>For four fabrics: surface image (a), OCT orthogonal views (b) and the extracted contact map (c).</figcaption></figure></div>
+    <h2>Key specifications</h2>
+    <table class="specs">
+      <tr><td>Instrument</td><td>Commercial OCT system</td></tr>
+      <tr><td>Field of view</td><td>Up to 9 x 9 mm, 2 mm deep</td></tr>
+      <tr><td>Outputs</td><td>3D topography, contact-point maps</td></tr>
+      <tr><td>Processing</td><td>Custom voxel-cluster surface detection</td></tr>
+    </table>
+  </div>
+  <a class="back" href="../#work">&larr; Back to all projects</a>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><span class="foot-brand"><img src="../assets/img/logo-leaf.png" alt=""> &copy; Oakridge Instruments Ltd.</span><span>Vancouver, BC</span></div>
+</footer>
+</body>
+</html>

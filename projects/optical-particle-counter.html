@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multi-angle optical particle counter | Oakridge Instruments Ltd.</title>
+  <meta name="description" content="Design and simulation of an optical particle counter that identifies particle material as well as size, using multi-angle light scattering.">
+  <meta name="theme-color" content="#0b100e">
+  <link rel="icon" href="../assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/logo-leaf.png" alt="Oakridge Instruments logo"><span>Oakridge Instruments</span></a>
+    <nav class="nav"><a href="../#work">Projects</a><a href="../#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page-head">
+    <p class="section-label">Sample project, not under NDA</p>
+    <h1>Multi-angle optical particle counter</h1>
+    <p class="lead-sub">An optical particle counter that measures the material of each airborne particle as well as its size, by collecting scattered light at several angles.</p>
+    <div class="tags"><span class="tag">Aerosols</span><span class="tag">Optics</span><span class="tag">Simulation</span></div>
+  </div>
+  <figure class="hero-figure">
+    <img src="../assets/img/projects/opc-system.jpg" alt="Multi-angle optical particle counter sensing chamber with detectors arranged around a central flow cell">
+  </figure>
+  <div class="prose">
+    <h2>The problem</h2>
+    <p>Standard optical particle counters size particles by comparing their scattered light with polystyrene latex calibration spheres. Real atmospheric particles are made of other materials, so their sizes can be misreported. Knowing the material reduces that error.</p>
+    <h2>How it works</h2>
+    <p>Light scattered by each particle is collected at several side angles. The ratio between the angles carries information about the particle's refractive index, and so its material. We modelled single-particle scattering with Mie theory and wrote code to predict the light collected by a mirror, lens or sensor of a given size for each particle size.</p>
+    <h2>Flow design</h2>
+    <p>The airflow through the sensing chamber was simulated with a finite volume model and Lagrangian particle tracking, to compare how efficiently different chamber designs deliver particles through the beam.</p>
+    <div class="gallery gallery-1"><figure><img src="../assets/img/projects/opc-cfd.jpg" alt="Sensing chamber geometry, CFD mesh and simulated flow streamlines" loading="lazy"><figcaption>Sensing chamber: geometry, CFD mesh and simulated flow through the chamber.</figcaption></figure></div>
+    <h2>Validation</h2>
+    <p>Measurements matched the simulations closely. Interferometric Mie imaging and microscope images were used to check the results.</p>
+    <div class="gallery gallery-1"><figure><img src="../assets/img/projects/opc-intensity.jpg" alt="Surface plots of scattered light intensity on the detector" loading="lazy"><figcaption>Scattered light intensity maps recorded on the detector.</figcaption></figure></div>
+    <h2>Key specifications</h2>
+    <table class="specs">
+      <tr><td>Method</td><td>Multi-angle side scattering</td></tr>
+      <tr><td>Scattering model</td><td>Mie theory</td></tr>
+      <tr><td>Flow model</td><td>Finite volume with Lagrangian particle tracking</td></tr>
+      <tr><td>Validation</td><td>Interferometric Mie imaging, microscopy</td></tr>
+    </table>
+  </div>
+  <a class="back" href="../#work">&larr; Back to all projects</a>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><span class="foot-brand"><img src="../assets/img/logo-leaf.png" alt=""> &copy; Oakridge Instruments Ltd.</span><span>Vancouver, BC</span></div>
+</footer>
+</body>
+</html>
